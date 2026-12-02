@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Editor</string>
+    <string name="open">Open</string>
+    <string name="edit">Edit</string>
+    <string name="original">Original</string>
+    <string name="save">Save</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="strength">Strength</string>
+    <string name="off">off</string>
+    <string name="looks">Looks</string>
+    <string name="light">Light</string>
+    <string name="crop">Crop</string>
+    <string name="free">Free</string>
+    <string name="reset">Reset</string>
+    <string name="flip">Flip</string>
+    <string name="turn">Turn 90°</string>
+    <string name="open_title">Open a photo</string>
+    <string name="open_hint">Tap anywhere here to choose one</string>
+    <string name="choose">Choose a photo</string>
+    <string name="no_picker">No app to pick photos with</string>
+    <string name="cant_open">Couldn\'t open that photo</string>
+    <string name="saving">Saving…</string>
+    <string name="saved">Saved to Pictures/Pocket Editor</string>
+    <string name="ai_found">This photo carries AI metadata: it will be removed when you save</string>
+    <string name="saved_clean">Saved to Pictures/Pocket Editor, metadata removed</string>
+    <string name="cant_save">Couldn\'t save the photo</string>
+    <string name="need_storage">Saving needs access to your photos</string>
+    <string-array name="looks">
+        <item>Natural</item><item>Golden</item><item>Lakeside</item><item>Faded</item>
+        <item>Vivid</item><item>Noir</item><item>Sunset</item><item>Frost</item>
+        <item>Film</item><item>Matte</item><item>Drama</item><item>Mono</item>
+        <item>Retro</item><item>Pastel</item>
+    </string-array>
+    <string-array name="adjustments">
+        <item></item>
+        <item>Exposure</item><item>Brightness</item><item>Contrast</item><item>Highlights</item>
+        <item>Darks</item><item>Shadows</item><item>Saturation</item><item>Vibrance</item>
+        <item>Warmth</item><item>Tint</item><item>Black point</item><item>Posterize</item>
+        <item>Sharpness</item><item>Clarity</item><item>Grain</item><item>Noise reduction</item>
+        <item>Vignette</item><item>Seam carving</item>
+    </string-array>
+</resources>

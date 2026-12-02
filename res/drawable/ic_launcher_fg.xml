@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A low sun over two mountain ranges, inside the crop frame's corners. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The sun -->
+    <path android:pathData="M54 47m-12 0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="43"
+                android:gradientRadius="14">
+                <item android:offset="0" android:color="#FFFFF3C4" />
+                <item android:offset="1" android:color="#FFF6C453" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- The far range -->
+    <path android:fillColor="#FF3A2650"
+        android:pathData="M0 66L18 54L28 60L44 46L56 57L66 50L82 61L94 53L108 62V108H0z" />
+    <!-- The near range -->
+    <path android:pathData="M0 74L16 64L30 72L48 58L64 70L76 64L92 74L108 68V108H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="54" android:startY="58" android:endX="54" android:endY="108">
+                <item android:offset="0" android:color="#FF1A1428" />
+                <item android:offset="1" android:color="#FF07060C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- The crop frame's corners -->
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M30 42V30h12M66 30h12v12M78 66v12H66M42 78H30V66" />
+</vector>

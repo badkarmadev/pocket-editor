@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E2147"/><stop offset=".45" stop-color="#6B3A78"/>
+      <stop offset=".78" stop-color="#E0704A"/><stop offset="1" stop-color="#F4B55A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="54" cy="43" r="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF3C4"/><stop offset="1" stop-color="#F6C453"/>
+    </radialGradient>
+    <linearGradient id="near" x1="0" y1="58" x2="0" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A1428"/><stop offset="1" stop-color="#07060C"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="108" height="108" fill="url(#sky)"/>
+    <circle cx="54" cy="47" r="12" fill="url(#sun)"/>
+    <path fill="#3A2650" d="M0 66L18 54L28 60L44 46L56 57L66 50L82 61L94 53L108 62V108H0z"/>
+    <path fill="url(#near)" d="M0 74L16 64L30 72L48 58L64 70L76 64L92 74L108 68V108H0z"/>
+    <path fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"
+      d="M30 42V30h12M66 30h12v12M78 66v12H66M42 78H30V66"/>
+  </g>
+</svg>

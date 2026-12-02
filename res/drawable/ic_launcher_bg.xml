@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sky at dusk: indigo above, rose, then amber at the horizon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M0 0h108v108H0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="54" android:startY="0" android:endX="54" android:endY="80">
+                <item android:offset="0" android:color="#FF1E2147" />
+                <item android:offset="0.45" android:color="#FF6B3A78" />
+                <item android:offset="0.78" android:color="#FFE0704A" />
+                <item android:offset="1" android:color="#FFF4B55A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

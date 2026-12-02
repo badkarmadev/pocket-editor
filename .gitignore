@@ -1,0 +1,17 @@
+# Build output
+build/
+
+# Signing keys and their passwords: never commit these
+*.keystore
+*.jks
+keystore.properties
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# The original HTML mock-up (third-party code, not ours to licence)
+example/

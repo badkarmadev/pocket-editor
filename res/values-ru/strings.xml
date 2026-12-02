@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Editor</string>
+    <string name="open">Открыть</string>
+    <string name="edit">Правка</string>
+    <string name="original">Оригинал</string>
+    <string name="save">Сохранить</string>
+    <string name="undo">Отменить</string>
+    <string name="redo">Повторить</string>
+    <string name="strength">Сила</string>
+    <string name="off">выкл</string>
+    <string name="looks">Стили</string>
+    <string name="light">Свет</string>
+    <string name="crop">Кадр</string>
+    <string name="free">Своб.</string>
+    <string name="reset">Сброс</string>
+    <string name="flip">Отразить</string>
+    <string name="turn">Повернуть на 90°</string>
+    <string name="open_title">Откройте фото</string>
+    <string name="open_hint">Коснитесь здесь, чтобы выбрать</string>
+    <string name="choose">Выберите фото</string>
+    <string name="no_picker">Нет приложения для выбора фото</string>
+    <string name="cant_open">Не удалось открыть фото</string>
+    <string name="saving">Сохранение…</string>
+    <string name="saved">Сохранено в Pictures/Pocket Editor</string>
+    <string name="ai_found">В фото есть метаданные ИИ: при сохранении они будут удалены</string>
+    <string name="saved_clean">Сохранено в Pictures/Pocket Editor, метаданные удалены</string>
+    <string name="cant_save">Не удалось сохранить фото</string>
+    <string name="need_storage">Для сохранения нужен доступ к фото</string>
+    <string-array name="looks">
+        <item>Натурально</item><item>Золото</item><item>Озеро</item><item>Выцветший</item>
+        <item>Яркий</item><item>Нуар</item><item>Закат</item><item>Иней</item>
+        <item>Плёнка</item><item>Матовый</item><item>Драма</item><item>Моно</item>
+        <item>Ретро</item><item>Пастель</item>
+    </string-array>
+    <string-array name="adjustments">
+        <item></item>
+        <item>Экспозиция</item><item>Яркость</item><item>Контраст</item><item>Светлые участки</item>
+        <item>Тёмные участки</item><item>Тени</item><item>Насыщенность</item><item>Красочность</item>
+        <item>Теплота</item><item>Оттенок</item><item>Точка чёрного</item><item>Пастеризация</item>
+        <item>Резкость</item><item>Чёткость</item><item>Зернистость</item><item>Шумоподавление</item>
+        <item>Виньетка</item><item>Умное сжатие</item>
+    </string-array>
+</resources>
